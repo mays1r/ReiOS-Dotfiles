@@ -1,0 +1,33 @@
+# Local editor/OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Build and temporary output
+*.tmp
+*.log
+.cache/
+.cache-*/
+
+# Generated ISO/build output
+/out/
+/work/
+*.iso
+*.img
+
+# Machine-specific benchmark scratch files (keep named benchmark reports trackable)
+bench/*.local.txt
+
+# Secrets and private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+secrets/
