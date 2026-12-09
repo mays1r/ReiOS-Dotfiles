@@ -1,7 +1,6 @@
 import Quickshell
 import Quickshell.Io
 import QtQuick
-import "Theme.qml" as Theme
 
 FloatingWindow {
     id: win

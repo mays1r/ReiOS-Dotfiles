@@ -1,6 +1,5 @@
 import Quickshell
 import QtQuick
-import "Theme.qml" as Theme
 
 PanelWindow {
     id: panel
